@@ -6,3 +6,4 @@ The dedicated directory script especially supports ESM, which means you can use 
 
 In order to enable scripting, you need to turn on experimental features in Essentials mod.
 
+And the entrypoint for dedicated script is `scripts/index.js`
