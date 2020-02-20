@@ -13,5 +13,5 @@ Usage:
 
 FAQ
 ----
-Q: Why use volume instead of package everything to image?
+Q: Why use volume instead of package everything to image?<br>
 A: Because the config files and level storage are mutable and cannot simply be mounted... And if you really want to package them, you can simply use custom dockerfile.
