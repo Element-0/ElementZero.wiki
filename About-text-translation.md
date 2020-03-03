@@ -1,24 +1,57 @@
 Since i18n is hard, I decide to use resource pack instead of hard-coded string. So you can apply an resource pack for translation.
 
-(PS: Translation may not be good enough, just for reference)
-
 ```
-commands.generic.selector.empty=Target selector is empty
-commands.generic.selector.tooManyTargets=Too many targets are selected
-commands.generic.error.invalidPlayer='%s' can only be used by player
+commands.generic.selector.empty=Missing target selector.
+commands.generic.selector.tooManyTargets=Too many targets matched selector.
+commands.generic.error.invalidPlayer='%s', this command can only used by players.
 
-commands.tpa.description=Send teleport request to a player
-commands.tpa.error.pending=You cannot send more than 1 teleport request
-commands.tpa.message.sent=%s want to teleport here
-commands.tpa.message.reject=Your teleport request has been rejected
-commands.tpa.success=Request sent
-commands.tpa.error.empty=There no pending teleport request
-commands.tpaccept.success=Accepted the teleport request from %s
-commands.tpdeny.success=Rejected the teleport request from %s
-commands.tpaccept.description=Accept the teleport request
-commands.tpdeny.description=Reject the teleport request
+commands.tpa.description=Send tpa request to players.
+commands.tpa.error.pending=Target has a pending tpa request.
+commands.tpa.message.sent=%s requested to teleport to you.
+commands.tpa.message.reject=Target has rejected your teleport request.
+commands.tpa.success=Teleport request sent.
+commands.tpa.error.empty=You have no pending teleport request.
+commands.tpaccept.success=Accepted teleport request from %s.
+commands.tpdeny.success=Denied teleport request from %s.
+commands.tpaccept.description=Accepted teleport request.
+commands.tpdeny.description=Denied teleport request.
 
-commands.custom-name.description=Set custom name for player
-commands.custom-name.success.set=Successfully set custom name for %d players
-commands.custom-name.success.clear=Successfully clear custom name for %d players
+commands.custom-name.description=Set custom name.
+commands.custom-name.success.set=Successfully changed custom name for %d players.
+commands.custom-name.success.clear=Successfully reset custom name for %d players.
+
+commands.ban.description=Add players to the blacklist.
+commands.ban.success.uuid=Banned %s (UUID: %s).
+commands.ban.success.xuid=Banned %s (XUID: %d).
+commands.ban.error.unexcepted=Unexcepted error, the player can not be found.
+commands.ban.error.no.empty=Failed to ban empty name.
+commands.ban.success.name=Banned %s.
+
+commands.unban.description=Pardon players, you can use uuid/xuid/name.
+commands.unban.success.uuid=Unbanned uuid %s.
+commands.unban.success.xuid=Unbanned xuid %d.
+commands.unban.success.name=Unbanned %s.
+commands.unban.error.not.found=%s can not be unbanned, please check your spelling.
+commands.unban.error.no.empty=Failed to unban empty name.
+commands.unban.error.not.found.uuid=UUID %s is not banned.
+commands.unban.error.not.found.xuid=XUID %s is not banned.
+commands.unban.error.not.found.xuid=%s can not be unbanned, please check your spelling.
+
+commands.audit.description=Player action log.
+commands.audit.success=Audit staus: %s.
+
+commands.home.description=Teleport players to home.
+commands.home.error=You have no home set.
+commands.home.success=Teleported to home.
+
+commands.warp.description=Warp system.
+commands.warp.success.count=Your have %d warps.
+commands.warp.success.list=[%s@%d] (%s)
+commands.warp.error.format=Format for warp name is unexceptable.
+commands.warp.success.warp=Teleported you to %s (Location: %s).
+commands.warp.error.warp.not.found=Unable to find warp %s.
+commands.warp.success.set=Warp %s recorded (Location： %s).
+commands.warp.success.del=Warp %s deleted.
+commands.warp.error.set=Unable to set warp %s: %s
+commands.warp.error.del=Unable to delete warp %s: %s
 ```
