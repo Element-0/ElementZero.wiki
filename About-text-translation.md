@@ -23,7 +23,7 @@ commands.custom-name.success.clear=Successfully reset custom name for %d players
 commands.ban.description=Add players to the blacklist.
 commands.ban.success.uuid=Banned %s (UUID: %s).
 commands.ban.success.xuid=Banned %s (XUID: %d).
-commands.ban.error.unexcepted=Unexcepted error, the player can not be found.
+commands.ban.error.unexpected=Unexpected error, the player can not be found.
 commands.ban.error.no.empty=Failed to ban empty name.
 commands.ban.success.name=Banned %s.
 
@@ -38,7 +38,7 @@ commands.unban.error.not.found.xuid=XUID %s is not banned.
 commands.unban.error.not.found.xuid=%s can not be unbanned, please check your spelling.
 
 commands.audit.description=Player action log.
-commands.audit.success=Audit staus: %s.
+commands.audit.success=Audit status: %s.
 
 commands.home.description=Teleport players to home.
 commands.home.error=You have no home set.
@@ -47,7 +47,7 @@ commands.home.success=Teleported to home.
 commands.warp.description=Warp system.
 commands.warp.success.count=Your have %d warps.
 commands.warp.success.list=[%s@%d] (%s)
-commands.warp.error.format=Format for warp name is unexceptable.
+commands.warp.error.format=Format for warp name is unacceptable.
 commands.warp.success.warp=Teleported you to %s (Location: %s).
 commands.warp.error.warp.not.found=Unable to find warp %s.
 commands.warp.success.set=Warp %s recorded (Location： %s).
