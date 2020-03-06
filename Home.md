@@ -1,2 +1,1 @@
-Welcome to the wine-bdlauncher wiki!
-
+Welcome to the ElementZero wiki!
