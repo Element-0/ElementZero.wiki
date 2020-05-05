@@ -9,6 +9,27 @@ Usage:
 (PS: You can use `tar xvf pkg.tar.xz -C <bds folder> --strip 1` to extract files)
 3. Run it via docker cli, example: `docker run --rm -ti -p 19132:19132/udp -v <bds folder>:/data codehz/wine:bdlauncher-runtime`
 
+------
+
+## For Docker compose
+suggested by @IvanTurgenev, you need replace the path to real one
+
+```yaml
+version: "2"
+services:
+  bedrockmod:
+    image: codehz/wine:bdlauncher-runtime
+    container_name: bedrockmod
+    volumes:
+      - /home/xxx/bedrockmod:/data
+    network_mode: host
+    restart: unless-stopped
+    stdin_open: true
+    tty: true
+```
+
+
+
 ***
 
 FAQ
