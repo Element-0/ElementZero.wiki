@@ -5,5 +5,6 @@
 `WINEDEBUG=-all`<br>
 _you can put them to a launch script_
 3. Download and extract official bds (**WINDOWS VERSION**) https://www.minecraft.net/en-us/download/server/bedrock/
-4. Download and extract pkg.tar.xz from release (PS: You can use tar xvf pkg.tar.xz -C <bds folder> --strip 1 to extract files)
+4. Download and extract the ElementZero-*-win64.tar.zst from [releases](https://github.com/codehz/wine-bdlauncher/releases/latest) to the folder that you extracted the BDS to 
+(PS: You can use `tar xvf ElementZero-*-win64.tar.zst -C <bds folder> --strip-components 1` to extract files)
 5. `wine64 bedrock_server_mod.exe`
