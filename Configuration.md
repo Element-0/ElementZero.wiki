@@ -1,3 +1,5 @@
+#### Please note: This part of the wiki is a work-in-progress
+
 Use [ansicolor](https://github.com/shiena/ansicolor/blob/master/README.md) for console colours
 
 ```yaml
