@@ -12,7 +12,7 @@ Usage:
 ------
 
 ## For Docker compose
-suggested by (@IvanTurgenev)[https://github.com/IvanTurgenev], you need replace the path to real one
+suggested by [@IvanTurgenev](https://github.com/IvanTurgenev), you need replace the path to real one
 
 ```yaml
 version: "2"
