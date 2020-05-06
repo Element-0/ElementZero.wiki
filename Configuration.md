@@ -1,3 +1,5 @@
+Use [ansicolor](https://github.com/shiena/ansicolor/blob/master/README.md) for console colours
+
 ```yaml
 mod-enabled: true # enable / disable mods
 mod-default-enabled: false # default mod status
