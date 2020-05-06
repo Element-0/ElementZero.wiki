@@ -41,14 +41,9 @@ Otherwise paste this to the bottom:
 The file should now look something like this:
 ~~~
 [
-
-	
-
 	{
-
 		"pack_id" : "OTHER RESOURCE PACK",
 		"version" : [ 1, 0, 0 ]
-
 	},
 	{
 		"pack_id" : "06e3570b-2d86-4a60-9a0c-9c4ac03ec876",
