@@ -1,6 +1,6 @@
 0. Download official BDS from https://www.minecraft.net/en-us/download/server/bedrock/
 1. Extract to an empty folder
-2. Download pkg.tar.xz from latest release
+2. Download and extract the `ElementZero-*-win64.zip` from [releases](https://github.com/codehz/wine-bdlauncher/releases/latest) to the folder that you extracted the BDS to 
 3. Extract Dist to this folder (using 7-zip, be sure keep _mod.exe and bedrock_server.exe in same folder)
 4. Double click bedrock_server_mod.exe
 
