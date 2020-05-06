@@ -21,7 +21,7 @@ services:
     image: codehz/wine:bdlauncher-runtime
     container_name: bedrockmod
     volumes:
-      - /home/xxx/bedrockmod:/data
+      - /home/<userName>/bedrockmod:/data
     network_mode: host
     restart: unless-stopped
     stdin_open: true
