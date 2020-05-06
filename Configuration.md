@@ -1,9 +1,9 @@
 ```yaml
-mod-enabled: true # turn on/off mod feature
-mod-default-enabled: false # default mod enabled status
+mod-enabled: true # enable / disable mods
+mod-default-enabled: false # default mod status
 user-database: user.db # player database
 log-settings:
-  format: "%6$s %1$c [%2$s] (%3$s:%4$d) %5$s" # %6$s datetime %1$c priority %2$s tag %3$s source %4$d line
+  format: "%6$s %1$c [%2$s] (%3$s:%4$d) %5$s" # %6$s date and time %1$c priority %2$s tag %3$s source %4$d line
   database: log.db # log database
   hide-verbose: false # hide verbose log (still store in database)
   filters: [Database] # filter out log tag (still store in database)
