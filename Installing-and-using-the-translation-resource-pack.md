@@ -7,7 +7,7 @@ In order to install the [translation resource pack](https://github.com/Element-0
 2. Copy the folder into the development_resource_packs
 3. Go to the worlds folder, and then open the folder with the name of your world on it
 4. Paste the resource pack into resource_packs
-5. In the world folder, open or create a file called `source_packs.json`
+5. In the world folder, open or create a file called `world_resource_packs.json`
 6. The folder should look something like this:
 ~~~
 [
