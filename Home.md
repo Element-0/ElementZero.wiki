@@ -6,3 +6,4 @@ Welcome to the ElementZero wiki!
    * [Linux (using wine without docker)](Install-and-run-in-linux)
 1. [Installing translation resource pack for text](Installing-and-using-the-translation-resource-pack)
 2. [Configuration](Configuration)
+3. [How to use the scripting feature](How-to-use-the-scripting-feature)
