@@ -1,1 +1,0 @@
-Since i18n is hard, I decide to use resource pack instead of hard-coded string. So you can apply an resource pack for translation. (repo: https://github.com/Element-0/Translation)
