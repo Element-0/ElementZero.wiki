@@ -5,7 +5,7 @@ Usage:
 
 0. Make sure your user id is 1000 (Due to docker restrictions, the user id must match）
 1. Download and extract official BDS to a folder
-2. Download and extract this launcher from [releases](https://github.com/codehz/wine-bdlauncher/releases/latest)
+2. Download and extract this launcher from [releases] to the folder that you extracted the BDS to (https://github.com/codehz/wine-bdlauncher/releases/latest)
 (PS: You can use `tar xvf pkg.tar.xz -C <bds folder> --strip 1` to extract files)
 3. Run it via docker cli, example: `docker run --rm -ti -p 19132:19132/udp -v <bds folder>:/data codehz/wine:bdlauncher-runtime`
 
