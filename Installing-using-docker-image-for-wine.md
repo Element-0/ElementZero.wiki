@@ -1,9 +1,7 @@
-Image: codehz/wine:bdlauncher-runtime
-
 ***
 Usage:
 
-0. Make sure your user id is 1000 (Due to docker restrictions, the user id must match）
+0. Make sure your user id is 1000 (Due to docker restrictions, the user id must match)
 1. Download and extract official BDS to a folder
 2. Download and extract the `ElementZero-*-win64.tar.zst` from [releases](https://github.com/codehz/wine-bdlauncher/releases/latest) to the folder that you extracted the BDS to 
 (PS: You can use `tar xvf ElementZero-*-win64.tar.zst -C <bds folder> --strip-components 1` to extract files)
