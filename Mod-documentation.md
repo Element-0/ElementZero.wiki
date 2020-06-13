@@ -26,7 +26,11 @@ Settings: `none`
 
 Finally! A /ban command
 
-Usage: `/ban <name: string> [reason: string]`
+Usage:
+~~~
+/ban <name: string> [reason: string] - Ban a player
+/unban <name: string> - Unban a player
+~~~
 
 Settings: `enable-commands: true `
 
@@ -94,9 +98,9 @@ Money system.
 Usage:
 
 ```
-/balance
-/update-balance <target> <amount> <reason>
-/get-balance <target>
+/balance - Get your balance
+/update-balance <target> <amount> <reason> - Change a player's balance by a value
+/get-balance <target> - Get a player's balance
 ```
 
 Settings:
