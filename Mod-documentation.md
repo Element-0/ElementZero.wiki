@@ -4,8 +4,6 @@ Thanks to [@Weissnix4711](https://github.com/Weissnix4711) for the documentation
 
 # Built-in mods
 
-Because reading through source files is hard work, here's a collection of all relevant information:
-
 (Please note `usage` refers to in-game commands, while `settings` refers to the custom.yaml file.)
 
 ### Audit
