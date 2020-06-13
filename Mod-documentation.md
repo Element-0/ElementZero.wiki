@@ -1,3 +1,7 @@
+Thanks to [@Weissnix4711](https://github.com/Weissnix4711)
+
+***
+
 # Built-in mods
 
 Because reading through source files is hard work, here's a collection of all relevant information:
