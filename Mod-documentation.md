@@ -1,4 +1,4 @@
-Thanks to [@Weissnix4711](https://github.com/Weissnix4711)
+Thanks to [@Weissnix4711](https://github.com/Weissnix4711) for the documentation
 
 ***
 
