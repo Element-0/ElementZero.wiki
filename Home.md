@@ -8,3 +8,4 @@ Welcome to the ElementZero wiki!
 ](Installing-and-using-the-translation-resource-pack)
 2. [Configuration](Configuration)
 3. [How to use the scripting feature](How-to-use-the-scripting-feature)
+4. [Mod documentation](Mod-documentation)
