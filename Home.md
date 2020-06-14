@@ -11,6 +11,6 @@ A. Installation:
 B. [Installing and using the translation resource pack](Installing-and-using-the-translation-resource-pack)
 
 # Documentation
-1. [Configuration documentation (custom.yaml)](Configuration)
-2. [How to use the scripting feature (scripting API)](How-to-use-the-scripting-feature)
-3. [Mod documentation (Essentials, Audit, DynamicMOTD, e.t.c)](Mod-documentation)
+[Configuration documentation (custom.yaml)](Configuration)
+[How to use the scripting feature (scripting API)](How-to-use-the-scripting-feature)
+[Mod documentation (Essentials, Audit, DynamicMOTD, e.t.c)](Mod-documentation)
