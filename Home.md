@@ -7,8 +7,8 @@ A. Installation:
    * [Windows](Install-and-run-in-windows)
    * [Installing using docker image for wine (for linux, recomended)](Installing-using-docker-image-for-wine)
    * [Linux (using wine without docker)](Install-and-run-in-linux)
-B. [Installing and using the translation resource pack
-](Installing-and-using-the-translation-resource-pack)
+
+B. [Installing and using the translation resource pack](Installing-and-using-the-translation-resource-pack)
 
 # Documentation
 1. [Configuration documentation (custom.yaml)](Configuration)
