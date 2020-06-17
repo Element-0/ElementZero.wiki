@@ -27,6 +27,7 @@ Settings: `none`
 Finally! A /ban command
 
 Usage:
+
 ~~~
 /ban <name: string> [reason: string] - Ban a player
 /unban <name: string> - Unban a player
@@ -132,7 +133,20 @@ Usage:
 /global-warp set|del <name>
 ```
 
-Settings: `todo`
+Settings:
+
+```
+commands:
+  transferserver: true
+  custom-name: true
+  tpa:
+    enabled: true
+    timeout: 30
+  home: true
+  warp: true
+database: essentials.db
+world-database: essentials.db
+```
 
 ### Experimental
 
@@ -140,57 +154,57 @@ Use [experimental gameplay features](https://minecraft.gamepedia.com/Experimenta
 
 Usage: `no commands`
 
-Settings: `todo`
+Settings:
+
+```
+force-experimental-gameplay: false
+education-feature: false
+debug-packs: true
+```
 
 ### FlatWorld
 
-It's a flat world.
-
 Usage: `no commands`
 
-Settings: `todo`
+Settings: `none`
 
 ### NetworkStatus
 
 Usage: `no commands`
 
-Settings: `todo`
+Settings: `none`
 
 ### NoEncryption
 
 Usage: `no commands`
 
-Settings: `todo`
+Settings: `none`
 
 ### NullPlayerData
 
 Usage: `no commands`
 
-Settings: `todo`
+Settings: `bypass_op: false`
 
 ### PacketDumper
 
-Usage: `no commands`
-
-Settings: `todo`
-
-### Remote
+Dumps packet info. Useful for debugging.
 
 Usage: `no commands`
 
-Settings: `todo`
+Settings: `database: packet.db`
 
 ### ScriptingSupport
 
 Usage: `no commands`
 
-Settings: `todo`
+Settings: `none`
 
 ### SignCommand
 
 Usage: `no commands`
 
-Settings: `todo`
+Settings: `none`
 
 ### SpawnProtection
 
@@ -198,4 +212,15 @@ Protect a certain world area.
 
 Usage: `/spawn-protection <mode>`
 
-Settings: `todo`
+Settings:
+
+```
+start:
+  x:0
+  y:0
+end:
+  x:0
+  y:0
+allow-operator: false
+
+```
