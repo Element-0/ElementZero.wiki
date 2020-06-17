@@ -1,8 +1,11 @@
 Welcome to the ElementZero wiki!
 
-Please note: For certain commands to work such as `/balance` and for the output to look correct the translation resource pack is available with installation instructions [here](Installing-and-using-the-translation-resource-pack)
+# Building
+
+* [Building in linux](Building-in-linux)
 
 # Installation
+
 A. Installation:
    * [Windows](Install-and-run-in-windows)
    * [Installing using docker image for wine (for linux, recomended)](Installing-using-docker-image-for-wine)
@@ -10,9 +13,14 @@ A. Installation:
 
 B. [Installing and using the translation resource pack](Installing-and-using-the-translation-resource-pack)
 
+  * Please note: For certain commands to work such as `/balance` and for the output to look correct the translation resource pack is necessary.
+
 # Documentation
-[Configuration documentation (custom.yaml)](Configuration)
 
-[How to use the scripting feature (scripting API)](How-to-use-the-scripting-feature)
+* [Configuration (custom.yaml)](Configuration)
 
-[Mod documentation (Essentials, Audit, DynamicMOTD, e.t.c)](Mod-documentation)
+* [Mod documentation (Essentials, Audit, DynamicMOTD, e.t.c)](Mod-documentation)
+
+* [How to use the scripting feature (scripting API)](How-to-use-the-scripting-feature)
+
+* [Technical Information](Technical-Information)
