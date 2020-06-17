@@ -24,3 +24,9 @@ B. [Installing and using the translation resource pack](Installing-and-using-the
 * [How to use the scripting feature (scripting API)](How-to-use-the-scripting-feature)
 
 * [Technical Information](Technical-Information)
+
+# Mod development
+
+* [How to create a custom mod](How-to-create-a-custom-mod)
+
+  * [Legacy mod development](How-to-create-a-custom-mod-(legacy))
