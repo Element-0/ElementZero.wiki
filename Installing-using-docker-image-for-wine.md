@@ -30,7 +30,7 @@ docker stop|restart elementzero
 
 Note: It you wish to run the software in the background you can detach from the container with Ctrl+p followed by Ctrl+q.
 
-You can also start the server in daemon mode, by changing `-ti` to `-tid` in the startup command.
+You can also start the server in detached mode, by changing `-ti` to `-tid` in the the startup command.
 
 ## For Docker compose
 
