@@ -1,16 +1,37 @@
-***
-Usage:
+# Before you start:
 
-0. Make sure your user id is 1000 (Due to docker restrictions, the user id must match)
-1. Download and extract the official BDS software (WINDOWS VERSION) https://www.minecraft.net/en-us/download/server/bedrock/ to a folder
-2. Download and extract the `ElementZero-*-win64.tar.zst` from [releases](https://github.com/codehz/wine-bdlauncher/releases/latest) to the folder that you extracted the BDS software to 
-(PS: You can use `tar xvf ElementZero-*-win64.tar.zst -C <bds folder> --strip-components 1` to extract files)
-3. Run it via docker cli, example: `docker run --rm -ti -p 19132:19132/udp -v <bds folder>:/data codehz/wine:bdlauncher-runtime`
+0. Make sure your user id is 1000 (Due to docker restrictions, the user id must match). On Debian based distros this can be checked with `id -u <username>`
 
-------
+# Downloading
+
+1. Download the official BDS software (WINDOWS VERSION) from [here](https://www.minecraft.net/en-us/download/server/bedrock/). Extract it wherever you like.
+2. Download and extract the `ElementZero-*-win64.tar.zst` from [releases](https://github.com/codehz/wine-bdlauncher/releases/latest) to the folder that you extracted the BDS software to. You can use `tar xvf ElementZero-*-win64.tar.zst -C <bds folder> --strip-components 1` to extract files. If this doesn't work, please download a different format, and use a corresponding program to extract.
+
+# Running the software
+
+You have multiple options here. The easiest would be to run it via docker cli. If you wish, you could also make a custom Dockerfile.
+
+## Docker cli
+
+To run the server:
+
+```
+docker run --rm -ti --name elementzero -p 19132:19132/udp -v <bds folder>:/data codehz/wine:bdlauncher-runtime
+```
+
+Remember to replace `<bds folder>` with the folder containing both BDS, and ElementZero. It's also recommended to put this command in a script. To stop / restart the server you can use:
+
+```
+docker stop|restart elementzero
+```
+
+Note: It you wish to run the software in the background you can detach from the container with Ctrl+p followed by Ctrl+q.
+
+You can also start the server in daemon mode, by changing `-ti` to `-tid` in the startup command.
 
 ## For Docker compose
-suggested by [@IvanTurgenev](https://github.com/IvanTurgenev), you need replace the path to real one
+
+Suggested by [@IvanTurgenev](https://github.com/IvanTurgenev).
 
 ```yaml
 version: "2"
@@ -19,18 +40,14 @@ services:
     image: codehz/wine:bdlauncher-runtime
     container_name: bedrockmod
     volumes:
-      - /home/<userName>/bedrockmod:/data
+      - <bds folder>:/data
     network_mode: host
     restart: unless-stopped
     stdin_open: true
     tty: true
 ```
 
+# FAQ
 
-
-***
-
-FAQ
-----
 Q: Why use volume instead of package everything to image?<br>
 A: Because the config files and level storage are mutable and cannot simply be mounted... And if you really want to package them, you can simply use custom dockerfile.
