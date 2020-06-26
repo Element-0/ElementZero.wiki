@@ -1,15 +1,18 @@
 # Before you start:
 
-0. Make sure your user id is 1000 (Due to docker restrictions, the user id must match). On Debian based distros this can be checked with `id -u <username>`
+0. Make sure your user id is 1000 (Due to Docker restrictions, the user id must match). On Debian based distros this can be checked with `id -u <username>`
+
+1. Make sure you have Docker installed. See the [docs](https://docs.docker.com/engine/install/debian/) for more information. The above link is only for Debian, but you can find other distros in the menu.
 
 # Downloading
 
-1. Download the official BDS software (WINDOWS VERSION) from [here](https://www.minecraft.net/en-us/download/server/bedrock/). Extract it wherever you like.
-2. Download and extract the `ElementZero-*-win64.tar.zst` from [releases](https://github.com/codehz/wine-bdlauncher/releases/latest) to the folder that you extracted the BDS software to. You can use `tar xvf ElementZero-*-win64.tar.zst -C <bds folder> --strip-components 1` to extract files. If this doesn't work, please download a different format, and use a corresponding program to extract.
+2. Download the official BDS software (WINDOWS VERSION) from [here](https://www.minecraft.net/en-us/download/server/bedrock/). Extract it wherever you like.
+
+3. Download and extract the `ElementZero-*-win64.tar.zst` from [releases](https://github.com/codehz/wine-bdlauncher/releases/latest) to the folder that you extracted the BDS software to. You can use `tar xvf ElementZero-*-win64.tar.zst -C <bds folder> --strip-components 1` to extract files. If this doesn't work, please download a different format, and use a corresponding program to extract.
 
 # Running the software
 
-You have multiple options here. The easiest would be to run it via docker cli. If you wish, you could also make a custom Dockerfile.
+You have multiple options here. The easiest would be to run it via Docker cli. If you wish, you could also make a custom Dockerfile.
 
 ## Docker cli
 
