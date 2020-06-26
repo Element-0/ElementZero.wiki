@@ -1,8 +1,8 @@
-# Before you start:
+# Before you start
 
 0. Make sure your user id is 1000 (Due to Docker restrictions, the user id must match). On Debian based distros this can be checked with `id -u <username>`
 
-1. Make sure you have Docker installed. See the [docs](https://docs.docker.com/engine/install/debian/) for more information. The above link is only for Debian, but you can find other distros in the menu.
+1. Make sure you have Docker installed. See the [docs](https://docs.docker.com/engine/install/debian/) for more information. The above link is only for Debian, but you can find other distros in the menu. **Using the version from your distro's repository is not enough! You must add Docker's own repository.**
 
 # Downloading
 
