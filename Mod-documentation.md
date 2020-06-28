@@ -2,13 +2,19 @@ Thanks to [@Weissnix4711](https://github.com/Weissnix4711) for the documentation
 
 ***
 
-# Built-in mods
+# Mod documentation
+
+## Custom mods
+
+Documentation for other mods can be found on their own GitHub repo, or by asking the creator(s).
+
+## Built-in mods
 
 (Please note `usage` refers to in-game commands, while `settings` refers to the custom.yaml file.)
 
 ### Audit
 
-Record player action, inventory transaction packet into database. Provide api to handle those events. API usage: See [SpawnProtection mod](BuiltinMods/SpawnProtection/)
+Records player actions and inventory transaction packet into database. This mod also provides an API to handle those events. For API usage, see the [spawn protection mod](BuiltinMods/SpawnProtection/).
 
 Usage: `/audit [on|off]`
 
@@ -24,7 +30,7 @@ Settings: `none`
 
 ### Blacklist
 
-Finally! A /ban command
+Finally! A /ban command. This plugin adds a functional blacklist, so you can block certain players from joining your server.
 
 Usage:
 
@@ -40,6 +46,20 @@ Settings: `enable-commands: true `
 Usage: `no commands`
 
 Settings: `none`
+
+### Bus
+
+WIP mod to allow for remote access / web interface. Also see [MiniBus](https://github.com/codehz/MiniBus).
+
+Usage: `no commands`
+
+Settings:
+
+```
+name: "element-zero"
+host: "127.0.0.1"
+port: 4040
+```
 
 ### ChatAPI
 
@@ -79,7 +99,7 @@ command:
 
 ### DynamicMotd
 
-Have a changing Moto of the Day!
+Have a changing Moto of the Day! With customisable intervals.
 
 Usage: `no commands`
 
@@ -94,7 +114,7 @@ interval: 5 # refresh interval
 
 ### Economy
 
-Money system.
+Adds a complete money system to the game. This is designed for other plugins to make use of, and be able to interact with. Very similar to [EconomyAPI](https://poggit.pmmp.io/p/EconomyAPI) for PocketmineMP.
 
 Usage:
 
@@ -113,7 +133,7 @@ command: true
 
 ### Essentials
 
-A simple port of Bukkit's [essentials plugin](https://dev.bukkit.org/projects/essentials).
+A simple port of Bukkit's [essentials plugin](https://dev.bukkit.org/projects/essentials). Includes nicknames, teleportation, warps, and more.
 
 Usage:
 
@@ -150,7 +170,7 @@ world-database: essentials.db
 
 ### Experimental
 
-Use [experimental gameplay features](https://minecraft.gamepedia.com/Experimental_Gameplay).
+Use [experimental gameplay features](https://minecraft.gamepedia.com/Experimental_Gameplay). This would usually be disabled in BDS.
 
 Usage: `no commands`
 
@@ -164,6 +184,8 @@ debug-packs: true
 
 ### FlatWorld
 
+A flat world plugin, which allows you to customise the world you play on. Similar to the [custom superflat](https://minecraft.gamepedia.com/Superflat) world type, found in Java Edition.
+
 Usage: `no commands`
 
 Settings: `none`
@@ -175,6 +197,8 @@ Usage: `no commands`
 Settings: `none`
 
 ### NoEncryption
+
+Disables encryption. May give a small performance boost.
 
 Usage: `no commands`
 
@@ -208,7 +232,7 @@ Settings: `none`
 
 ### SpawnProtection
 
-Protect a certain world area.
+Protect a certain world area around spawn. Players cannot destroy / place blocks in this region.
 
 Usage: `/spawn-protection <mode>`
 
