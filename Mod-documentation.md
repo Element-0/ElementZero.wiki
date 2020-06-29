@@ -2,13 +2,11 @@ Thanks to [@Weissnix4711](https://github.com/Weissnix4711) for the documentation
 
 ***
 
-# Mod documentation
-
-## Custom mods
+# Custom mods
 
 Documentation for other mods can be found on their own GitHub repo, or by asking the creator(s).
 
-## Built-in mods
+# Built-in mods
 
 (Please note `usage` refers to in-game commands, while `settings` refers to the custom.yaml file.)
 
