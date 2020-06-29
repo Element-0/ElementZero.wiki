@@ -1,11 +1,14 @@
-ElementZero supports scripting.
+# ElementZero supports the scripting system.
 
-In addition to being enabled in the behavior package, it can also be used in a dedicated directory `scripts`.
+(Please note this area of the wiki is still a WIP).
 
-The dedicated directory script especially supports ESM, which means you can use `import` and `export` statements, remember to append `.js` to the end.
+For more information and documentation for the vanilla scripting API, click [here](https://minecraft.gamepedia.com/Bedrock_Edition_beta_scripting_documentation).
 
-In order to enable scripting, you need to turn on experimental features in Essentials mod.
+In addition to behavior packs, scripts can also be added to a dedicated `scripts` directory. These scripts also support ESM, which means you can use `import` and `export` statements, Just remember to append `.js` to the end.
 
-And the entrypoint for dedicated script is `scripts/index.js`, you can also put them in a behaviour pack
+# Using scripts
 
-For more information and documentation for the vanilla scripting API, click [here](https://minecraft.gamepedia.com/Bedrock_Edition_beta_scripting_documentation)
+In order to enable scripting, you need to turn on experimental features. This can be done in `custom.yaml`.
+
+
+The entrypoint for dedicated scripts is `scripts/index.js`. You can also put them in a behaviour pack.
