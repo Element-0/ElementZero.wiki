@@ -30,3 +30,19 @@ B. [Installing and using the translation resource pack](Installing-and-using-the
 * [How to create a custom mod](How-to-create-a-custom-mod)
 
   * [Legacy mod development](How-to-create-a-custom-mod-(legacy))
+
+---
+
+# Contact
+
+### Issues / bug reports
+
+Please use the [issues tab](https://github.com/Element-0/ElementZero/issues), here on GitHub. This is for all issues with EZ itself, or any built-in mods.
+
+### Mod promotion / requests
+
+Please see our [forums page](https://elementzero.flarum.cloud/).
+
+### General discussion
+
+We have a [telegram](https://t.me/ezloader).
