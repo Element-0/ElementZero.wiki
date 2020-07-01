@@ -218,6 +218,10 @@ Settings: `database: packet.db`
 
 ### ScriptingSupport
 
+Use your own scripts, in a dedicated `scripts` folder. No need for behaviour packs!
+
+For more info, see the [scripting](https://github.com/Element-0/ElementZero/wiki/How-to-use-the-scripting-feature) page.
+
 Usage: `no commands`
 
 Settings: `none`
