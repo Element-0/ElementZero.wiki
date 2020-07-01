@@ -228,6 +228,8 @@ Settings: `none`
 
 ### SignCommand
 
+**Temporarily disabled, as it is currently broken.**
+
 Usage: `no commands`
 
 Settings: `none`
