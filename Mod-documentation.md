@@ -41,6 +41,8 @@ Settings: `enable-commands: true `
 
 ### BossBarSupport
 
+This plugin enables you to use the bossbar in your own custom scripts. See the [scripting documentation](How-to-use-the-scripting-feature) for more details.
+
 Usage: `no commands`
 
 Settings: `none`
@@ -73,6 +75,8 @@ Settings: `none`
 
 ### CrashHandler
 
+Helps to diagnose issues and crashes, by printing information to the console.
+
 Usage: `no commands`
 
 Settings: `none`
@@ -98,6 +102,8 @@ command:
 ### DynamicMotd
 
 Have a changing Moto of the Day! With customisable intervals.
+
+Note: Colours also work. Use the `§` symbol, followed by another character. [Here is a list of possible combinations.](https://minecraft.tools/en/color-code.php)
 
 Usage: `no commands`
 
@@ -126,7 +132,7 @@ Settings:
 
 ```
 database: economy.db
-command: true
+command: true # enables commands. API still usable, as long as mod is enabled
 ```
 
 ### Essentials
@@ -170,6 +176,8 @@ world-database: essentials.db
 
 Use [experimental gameplay features](https://minecraft.gamepedia.com/Experimental_Gameplay). This would usually be disabled in BDS.
 
+Education edition can also be forced through this method.
+
 Usage: `no commands`
 
 Settings:
@@ -182,7 +190,7 @@ debug-packs: true
 
 ### FlatWorld
 
-A flat world plugin, which allows you to customise the world you play on. Similar to the [custom superflat](https://minecraft.gamepedia.com/Superflat) world type, found in Java Edition.
+A flat world plugin, which allows you to customise the world you play on. Similar to the [custom superflat](https://minecraft.gamepedia.com/Superflat) world type, found in Java Edition. Currently a WIP.
 
 Usage: `no commands`
 
