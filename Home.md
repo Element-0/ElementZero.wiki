@@ -2,6 +2,7 @@ Welcome to the ElementZero wiki!
 
 # Building
 
+* [Building in Windows](Building-in-Windows)
 * [Building in linux](Building-in-linux)
 
 # Installation
