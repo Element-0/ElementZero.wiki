@@ -1,3 +1,7 @@
+Thanks to [CvldYT](https://github.com/CvldYT) for some of this documentation.
+
+---
+
 # GitHub actions
 
 These can be buggy, but will be the latest, most up-to-date version of the software currently available.
