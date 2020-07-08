@@ -22,7 +22,7 @@ To run the server:
 docker run --rm -ti --name elementzero -p 19132:19132/udp -v <bds folder>:/data codehz/wine:bdlauncher-runtime
 ```
 
-Remember to replace `<bds folder>` with the folder containing both BDS, and ElementZero. Also, if you plan on using the restart command below, you have to remobe the `--rm` flag from the run command.
+Remember to replace `<bds folder>` with the folder containing both BDS, and ElementZero. Also, if you plan on using the restart command below, you have to remove the `--rm` flag from the run command.
 
 To stop / restart the server you can use:
 
