@@ -7,4 +7,4 @@
 
 P.S. If you built ElementZero from source by yourself instead of installing a released version from github releases page (pkg.tar.gz) you also need to copy BDS folder\bedrock_server_mod.lib file to BDS folder\Lib sub-folder.
 
-If you have any question, you can join our telegram group [@wine_bdlauncher](https://t.me/wine_bdlauncher)
+If you have any question, you can join our telegram group [@ezloader](https://t.me/ezloader)
