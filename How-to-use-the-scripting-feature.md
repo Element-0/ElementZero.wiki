@@ -55,3 +55,23 @@ import {
 ```
 
 You can also import and export declarations from your own scripts. In this case, you would replace `"ez:moduleName"` with `"./fileName.js"`.
+
+## Common functions
+
+[More info here](https://bedrock.dev/docs/stable/Scripting#Script%20Bindings)
+
+### `console.log(message)`
+
+Logs a message to the console. `message` is any string you like. 
+
+### `executeCommand(command, callback)`
+
+Executes a command. `command` is a string containing the command you wish to execute. Note: do not start the string with `/`.
+
+### `broadcastEvent`
+
+### `createEventData`
+
+### `listenForEvent`
+
+### `registerEventData`
