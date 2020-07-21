@@ -75,3 +75,11 @@ Executes a command. `command` is a string containing the command you wish to exe
 ### `listenForEvent`
 
 ### `registerEventData`
+
+## Components
+
+[More info here](https://bedrock.dev/docs/stable/Scripting#Script%20Components)
+
+## Events
+
+[More info here](https://bedrock.dev/docs/stable/Scripting#Script%20Events)
