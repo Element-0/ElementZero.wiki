@@ -54,4 +54,4 @@ import {
 } from "ez:modulename";
 ```
 
-You can also import and export declarations from your own scripts. In this case, you would replace `"ez:moduleName"` with `"./fileName.js"`
+You can also import and export declarations from your own scripts. In this case, you would replace `"ez:moduleName"` with `"./fileName.js"`.
