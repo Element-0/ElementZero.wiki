@@ -253,10 +253,10 @@ Settings:
 ```
 start:
   x:0
-  y:0
+  z:0
 end:
   x:0
-  y:0
+  z:0
 allow-operator: false
 
 ```
