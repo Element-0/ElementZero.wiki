@@ -2,6 +2,7 @@
 
 ## Quick Links
 
+* [Website](https://Element-0.github.io/)
 * [Forums](https://elementzero.flarum.cloud)
 * [Telegram](https://t.me/ezloader)
 * [Issues Page](https://github.com/Element-0/ElementZero/issues)
