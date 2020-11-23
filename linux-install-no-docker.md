@@ -1,3 +1,7 @@
+# Install using wine (Without docker)
+
+**Not recommended. For advanced users only.**
+
 0. Install wine (>5.x)
 1. Copy normal vcruntime140_1,vcruntime140 from normal windows 10 machine
 2. Set environment variable <br>

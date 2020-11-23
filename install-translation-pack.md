@@ -1,3 +1,5 @@
+# Installing the Translation Resource Pack
+
 For command description and output to be displayed normaly, the [translation resource pack](https://github.com/Element-0/Translation) must be installed.
 
 In order to install the [translation resource pack](https://github.com/Element-0/Translation), you must follow the steps below:
