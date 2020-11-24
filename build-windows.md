@@ -4,7 +4,7 @@ Thanks to [CvldYT](https://github.com/CvldYT) for some of this documentation.
 
 ---
 
-# GitHub actions
+## GitHub actions
 
 These can be buggy, but will be the latest, most up-to-date version of the software currently available.
 
@@ -16,7 +16,7 @@ These can be buggy, but will be the latest, most up-to-date version of the softw
 6. Copy `dist.zip` file contents into the BDS folder (where you extracted BDS software to)
 7. Run bedrock_server_mod.exe and enjoy!
 
-# Building yourself
+## Building yourself
 
 0. Download bedrock dedicated server binary
 1. Generate bedrock_server_mod.lib (see below)
@@ -25,7 +25,7 @@ These can be buggy, but will be the latest, most up-to-date version of the softw
 4. Copy Dist/* to bds folder (or use [symlink](https://blogs.windows.com/windowsdeveloper/2016/12/02/symlinks-windows-10/))
 5. Run bedrock_server_mod.exe
 
-## Visual Studio 2019 workloads and components
+### Visual Studio 2019 workloads and components
 
 0. Microsoft.VisualStudio.Workload.NativeDesktop
 1. Microsoft.VisualStudio.Workload.ManagedDesktop
@@ -33,12 +33,12 @@ These can be buggy, but will be the latest, most up-to-date version of the softw
 3. Microsoft.VisualStudio.Component.Windows10SDK.18362
 4. Microsoft.VisualStudio.ComponentGroup.NativeDesktop.Llvm.Clang
 
-## How to use vcpkg
+### How to use vcpkg
 
 0. Install vcpkg in source tree `cd vcpkg && bootstrap-vcpkg.bat`
 1. Install dependencies by `vcpkg\vcpkg.exe install @vcpkg.txt` (run in $(SolutionDir))
 
-## How to get bedrock_server_mod.lib
+### How to get bedrock_server_mod.lib
 
 0. Download and install [EatPdb](https://github.com/CodeHz/EatPdb)
 1. Copy `$(SolutionDir)\eatpdb.yaml` to bds folder
